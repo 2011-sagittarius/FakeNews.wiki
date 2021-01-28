@@ -4,8 +4,7 @@ Resources from MVP
 http://cs229.stanford.edu/proj2017/final-reports/5244348.pdf
 http://cs229.stanford.edu/proj2018/report/125.pdf
 http://cs229.stanford.edu/proj2017/final-reports/5244160.pdf
-Towards data science web article:
-https://towardsdatascience.com/i-trained-fake-news-detection-ai-with-95-accuracy-and-almost-went-crazy-d10589aa57c
+
 Coursera guided project:
 https://www.coursera.org/projects/nlp-fake-news-detector
 Keggle dataset:
@@ -17,7 +16,5 @@ http://www.fakenewschallenge.org/
 
 Articles about 
 https://towardsdatascience.com/i-trained-fake-news-detection-ai-with-95-accuracy-and-almost-went-crazy-d10589aa57c
-
-https://medium.com/@tech_fort/classifying-text-with-neural-networks-and-mimir-in-javascript-94c9de20c0ac
 
 
