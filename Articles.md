@@ -24,3 +24,6 @@ https://www.researchgate.net/publication/319383049_Defining_Fake_News_A_typology
 
 List of fake news websites:
 https://en.wikipedia.org/wiki/List_of_fake_news_websites<br>
+
+Politifact Data/Webscrape:<br>
+https://srcole.github.io/2019/07/20/politifact/
